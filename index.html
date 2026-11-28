@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-9koxpF2bt2l8fPoUbHY0VxkqmNpW97pR8fDxISiKtqU='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-HkaiY2ltvlh6pRtkKQK6e5CnU+6ocL29JY04YQZouLQ='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <title>David Cornejo — Tech Lead y CEO de Zyvoi | AI engineering en Chile</title>
-<meta name="description" content="David Cornejo: Tech Lead en BancoEstado y CEO y cofundador de Zyvoi. AI engineering en Chile: agentes de IA, harness engineering, MCP y guardrails para llevar IA a producción de forma segura. Creador de cinco apps de código abierto.">
+<meta name="description" content="David Cornejo: Tech Lead en BancoEstado y Co-Founder &amp; CEO de Zyvoi. AI engineering en Chile: agentes de IA, MCP y guardrails para llevar IA a producción de forma segura, con 6+ años en banca y pagos.">
 <link rel="canonical" href="https://soydavidcornejo.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
@@ -14,7 +14,7 @@
 <meta name="theme-color" content="#13111a" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="David Cornejo — Tech Lead y CEO de Zyvoi | AI engineering en Chile">
-<meta property="og:description" content="Construyo productos digitales en los que la gente confía: más de 6 años en servicios financieros, cofundador y CEO de Zyvoi y creador de apps abiertas que dejan los datos de cada persona en su computador.">
+<meta property="og:description" content="Tech Lead en banca y pagos que lleva IA a producción de forma segura: 6+ años en servicios financieros, Co-Founder &amp; CEO de Zyvoi y creador de apps abiertas.">
 <meta property="og:url" content="https://soydavidcornejo.github.io/">
 <meta property="og:image" content="https://soydavidcornejo.github.io/img/compartir.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -25,8 +25,8 @@
 {"@context":"https://schema.org","@type":"Person","@id":"https://soydavidcornejo.github.io/#david",
  "name":"David Cornejo","givenName":"David","familyName":"Cornejo",
  "url":"https://soydavidcornejo.github.io/","image":"https://soydavidcornejo.github.io/img/david.jpg",
- "description":"Tech Lead y CEO y cofundador de Zyvoi. AI engineering en Chile: construyo productos digitales en los que la gente confía.",
- "jobTitle":["Tech Lead","CEO y cofundador de Zyvoi"],
+ "description":"Tech Lead y Co-Founder & CEO de Zyvoi. AI engineering en Chile: lidero equipos en banca y pagos y llevo IA a producción de forma segura.",
+ "jobTitle":["Tech Lead","Co-Founder & CEO de Zyvoi"],
  "worksFor":[{"@type":"Organization","name":"Zyvoi","url":"https://zyvoi.com","logo":"https://soydavidcornejo.github.io/img/zyvoi-logo.webp","founder":{"@id":"https://soydavidcornejo.github.io/#david"}},{"@type":"Organization","name":"BancoEstado"}],
  "alumniOf":{"@type":"CollegeOrUniversity","name":"INACAP"},
  "hasCredential":[{"@type":"EducationalOccupationalCredential","name":"Ingeniería en Informática","recognizedBy":{"@type":"CollegeOrUniversity","name":"INACAP"}}],
@@ -263,6 +263,9 @@ h3{text-wrap:balance}
 .proyecto{grid-column:span 2;background:var(--tarjeta);border:1px solid var(--linea);border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
 @media (max-width:900px){.proyecto{grid-column:span 3}}
 @media (max-width:600px){.proyectos{grid-template-columns:minmax(0,1fr)}.proyecto{grid-column:auto}}
+.mas-apps{margin-top:18px}
+.mas-apps>summary{cursor:pointer;display:inline-block;border:1px solid var(--linea);border-radius:999px;padding:8px 16px;font-size:15px;background:var(--tarjeta);margin-bottom:18px}
+.mas-apps>summary:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
 .pieza{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;align-items:center;margin:0 0 18px;padding:28px 30px;
   background:var(--acento-velo);border:1px solid var(--linea);border-radius:24px}
 .pieza .titulo{display:flex;align-items:center;gap:12px}
@@ -403,7 +406,8 @@ footer p{margin:0}
   .meta ul{gap:1pt}
   .meta li{padding-left:10pt}
   .meta li::before{width:5pt;height:5pt;border-width:1pt;top:.35em}
-  .proyectos{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:5pt}
+  .mas-apps{display:none}
+  .proyectos{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5pt}
   .proyecto,.proyecto:nth-child(-n+2){grid-column:auto!important;border-radius:7pt}
   .proyecto .cuerpo{padding:6pt 7pt;gap:3pt}
   .proyecto h3{font-size:10.5pt}
@@ -459,11 +463,11 @@ footer p{margin:0}
   <div class="portada">
     <div>
       <p class="nombre">David Cornejo</p>
-      <p class="ubicacion" data-t="ubicacion">AI engineering en Santiago de Chile</p>
-      <h1 class="tesis" data-t="tesis">Construyo productos digitales en los que la gente confía.</h1>
+      <p class="ubicacion" data-t="ubicacion">Tech Lead · AI Engineering · Santiago de Chile</p>
+      <h1 class="tesis" data-t="tesis">Llevo IA a producción de forma segura.</h1>
       <dl class="pruebas">
         <div><dt data-t="pi1">Servicios financieros</dt><dd data-t="pi1p">Más de 6 años construyendo software para banca, pensiones y crédito: BancoEstado, AFP (en SONDA) y financiamiento automotriz en Tanner (vía Amaris Consulting).</dd></div>
-        <div><dt data-t="pi2">Deporte y comunidad</dt><dd data-t="pi2p">Cofundador y CEO de Zyvoi: que más gente juegue y coordine menos.</dd></div>
+        <div><dt data-t="pi2">Deporte y comunidad</dt><dd data-t="pi2p">Co-Founder &amp; CEO de Zyvoi: que más gente juegue y coordine menos.</dd></div>
         <div><dt data-t="pi3">IA y privacidad</dt><dd data-t="pi3p">Apps abiertas que usan la IA de cada persona y dejan sus datos en su computador.</dd></div>
       </dl>
       <div class="acciones">
@@ -481,7 +485,7 @@ footer p{margin:0}
     <li><span class="valor" data-t="hc1v">12+ años</span><span class="dato" data-t="hc1p">en tecnología</span></li>
     <li><span class="valor" data-t="hc2v">6+ años</span><span class="dato" data-t="hc2p">en servicios financieros</span></li>
     <li><span class="valor">Tech Lead</span><span class="dato" data-t="hc3p">de equipos de desarrollo</span></li>
-    <li><a class="valor" href="#zyvoi" data-t="hc4v">Cofundador y CEO</a><span class="dato" data-t="hc4p">de Zyvoi</span></li>
+    <li><a class="valor" href="#zyvoi" data-t="hc4v">Co-Founder &amp; CEO</a><span class="dato" data-t="hc4p">de Zyvoi</span></li>
   </ul>
   <p class="trabaje"><span data-t="trabaje">He trabajado en</span> <span class="empresas">BancoEstado</span> <span class="empresas">Codelco <small><span data-t="via">vía</span> Vigalab</small></span> <span class="empresas">Tanner <small><span data-t="via">vía</span> Amaris Consulting</small></span> <span class="empresas">SONDA</span></p>
 </div>
@@ -517,14 +521,14 @@ footer p{margin:0}
     <div>
       <div class="zy-marca"><img class="figura" src="img/zyvoi-logo.webp" alt="" width="142" height="160" loading="lazy"><img class="palabra" src="img/zyvoi-palabra.webp" alt="Zyvoi" width="346" height="127" loading="lazy"></div>
       <p class="solo-imprimir zy-nombre-cv">Zyvoi</p>
-      <p class="zy-rol" data-t="zy_rol">Cofundador y CEO desde mayo de 2025.</p>
+      <p class="zy-rol" data-t="zy_rol">Co-Founder &amp; CEO desde mayo de 2025.</p>
       <h2 id="zy-titulo" data-t="zy_h">Para que más gente juegue y se conozca a través del deporte.</h2>
       <p class="zy-bajada" data-t="z_p">Una app chilena para encontrar partidos, armar equipos y reservar canchas: fútbol, pádel, tenis, básquetbol y más.</p>
       <ul class="zy-cifras">
-        <li><b data-t="zc5v">+200</b><span data-t="zc5p">jugadores registrados</span></li>
-        <li><b>222</b><span data-t="zc6p">partidos jugados</span></li>
+        <li><b>220+</b><span data-t="zc5p">jugadores registrados</span></li>
+        <li><b>220+</b><span data-t="zc6p">partidos jugados</span></li>
         <li><b data-t="zc1">Marzo 2026</b><span data-t="zc1p">lanzada en Chile, en iOS y Android</span></li>
-        <li><b data-t="zc2">4 deportes</b><span data-t="zc2p">en 7 regiones de Chile</span></li>
+        <li><b data-t="zc2">4 deportes</b><span data-t="zc2p">en 8 regiones de Chile</span></li>
         <li><b>Google for Startups</b><span data-t="zc3p">parte del programa Cloud</span></li>
         <li><b>100%</b><span data-t="zc4p">orgánico y bootstrapped</span></li>
       </ul>
@@ -586,7 +590,7 @@ footer p{margin:0}
       <div>
         <ol class="pasos">
           <li><h3 data-t="ps1">Un problema real</h3><p data-t="ps1p">Mis hijos estudiaban desde la foto del cuaderno y no había una herramienta simple para eso. Así nació Repasa.</p></li>
-          <li><h3 data-t="ps2">Lo construyo y lo abro</h3><p data-t="ps2p">Con agentes de IA llego a una versión usable, con pruebas automáticas, y la publico como código abierto. Así salieron las cinco apps.</p></li>
+          <li><h3 data-t="ps2">Lo construyo y lo abro</h3><p data-t="ps2p">Con agentes de IA llego a una versión usable, con pruebas automáticas, y la publico como código abierto. Así salieron las siete apps.</p></li>
           <li><h3 data-t="ps3">Uso real, aprendizaje real</h3><p data-t="ps3p">Al conectar Alcancía a una cuenta real de Mercado Pago aparecieron las compras en cuotas y los saldos que no cuadraban. Hoy la app los entiende.</p></li>
           <li><h3 data-t="ps4">Lo llevo a escala</h3><p data-t="ps4p">Lo aprendido en agentes, MCP y producto llega a Zyvoi y a mi trabajo como Tech Lead, y abre los próximos problemas por resolver.</p></li>
         </ol>
@@ -598,13 +602,12 @@ footer p{margin:0}
       <p class="motor-intro" data-t="p_motor">Lo que hace girar el ciclo rápido y con control. Cada pieza, con su prueba.</p>
         <ul class="kit">
       <li><h3 data-sin-traducir>Harness engineering</h3><p data-t="k1p">Diseño el entorno donde trabajan los agentes: una guía única por proyecto (AGENTS.md), herramientas y permisos acotados, y pruebas que funcionan como compuerta antes de cada cambio.</p><a class="enlace-prueba" href="https://github.com/alcancia-app/alcancia/blob/main/AGENTS.md" target="_blank" rel="noopener" data-t="kl1">Ver el AGENTS.md de Alcancía</a></li>
-      <li><h3 data-sin-traducir>Multi-agent orchestration</h3><p data-t="k2p">Equipos de desarrollo completamente automatizados corriendo en Raspberry Pi con OpenClaw y Hermes Agent, y flujos de agentes para ventas y contenido con bitácoras que aprenden.</p></li>
+      <li><h3 data-sin-traducir>Multi-agent orchestration</h3><p data-t="k2p">Flujos de agentes para ventas y contenido en Zyvoi: cada agente tiene su tarea, su bitácora y un humano que aprueba antes de enviar.</p></li>
       <li><h3 data-sin-traducir>Agentic coding</h3><p data-t="k3p">Claude Code, Codex y Gemini CLI como equipo del día a día, con subagentes especializados que revisan privacidad, seguridad y aportes de la comunidad.</p><a class="enlace-prueba" href="#proyectos" data-t="kl3">Ver los proyectos</a></li>
       <li><h3 data-sin-traducir>MCP &amp; context engineering</h3><p data-t="k4p">Servidores MCP para que la IA de cada persona consulte sus propios datos (Alcancía) y herramientas internas para Zyvoi, con el contexto justo y nada más.</p><a class="enlace-prueba" href="https://github.com/alcancia-app/alcancia/blob/main/bin/mcp_servidor.py" target="_blank" rel="noopener" data-t="kl4">Ver el servidor MCP de Alcancía</a></li>
       <li><h3 data-sin-traducir>Bring your own AI</h3><p data-t="k5p">Apps que usan la IA y la suscripción de cada persona, con transcripción local (whisper.cpp) y respuestas validadas antes de usarse.</p><a class="enlace-prueba" href="https://minuta-app.github.io/minuta/ia.html" target="_blank" rel="noopener" data-t="kl5">Cómo usa Minuta tu IA</a></li>
       <li><h3 data-sin-traducir>Guardrails</h3><p data-t="k6p">Formación en pentesting aplicada a los agentes: mínimo privilegio, llaves en el Llavero, solo lectura y revisión humana antes de publicar.</p><a class="enlace-prueba" href="https://github.com/alcancia-app/alcancia/tree/main/.claude/agents" target="_blank" rel="noopener" data-t="kl6">Ver los agentes revisores</a></li>
     </ul>
-      <p class="arq-linea" data-t="arq">En los cinco arquetipos de Boris Cherny, mi fuerte es prototipar, construir e impulsar. <a href="https://www.inc.com/ashley-couto/claude-code-startup-needs-employee-archetypes/91370409" target="_blank" rel="noopener">Los arquetipos, según Inc.</a></p>
     </div>
   </div>
 </section>
@@ -678,35 +681,19 @@ footer p{margin:0}
     </article>
     <div class="proyectos">
       <article class="proyecto">
-        <a class="foto" href="https://minuta-app.github.io/minuta/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/minuta.jpg" alt="" width="960" height="504" loading="lazy"></a>
-        <div class="cuerpo">
-          <div class="titulo"><img src="img/minuta.svg" alt="" width="32" height="32"><h3>Minuta</h3><span class="version" data-auto="version:minuta-app/minuta">v0.4.0</span><span class="licencia">AGPL-3.0</span></div>
-          <p data-t="minuta">Sal de cada reunión con las notas listas y sabiendo cómo mejorar tu forma de comunicar.</p>
-          <div class="pie"><a href="https://minuta-app.github.io/minuta/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/minuta-app/minuta" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
-        </div>
-      </article>
-      <article class="proyecto">
-        <a class="foto" href="https://graba-app.github.io/graba/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/graba.jpg" alt="" width="960" height="504" loading="lazy"></a>
-        <div class="cuerpo">
-          <div class="titulo"><img src="img/graba.svg" alt="" width="32" height="32"><h3>Graba</h3><span class="version" data-auto="version:graba-app/graba">v0.2.0</span><span class="licencia">AGPL-3.0</span></div>
-          <p data-t="graba">Graba tu pantalla con tu cámara y tu IA te deja notas, guion para YouTube, capítulos y subtítulos.</p>
-          <div class="pie"><a href="https://graba-app.github.io/graba/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/graba-app/graba" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
-        </div>
-      </article>
-      <article class="proyecto">
-        <a class="foto" href="https://corta-app.github.io/corta/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/corta.jpg" alt="" width="960" height="504" loading="lazy"></a>
-        <div class="cuerpo">
-          <div class="titulo"><img src="img/corta.svg" alt="" width="32" height="32"><h3>Corta</h3><span class="version" data-auto="version:corta-app/corta">v0.2.0</span><span class="licencia">AGPL-3.0</span></div>
-          <p data-t="corta">Editor para Shorts, Reels y TikTok: editas el texto y se edita el video. Sin marca de agua.</p>
-          <div class="pie"><a href="https://corta-app.github.io/corta/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/corta-app/corta" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
-        </div>
-      </article>
-      <article class="proyecto">
         <a class="foto" href="https://alcancia-app.github.io/alcancia/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/alcancia.jpg" alt="" width="960" height="504" loading="lazy"></a>
         <div class="cuerpo">
           <div class="titulo"><img src="img/alcancia.svg" alt="" width="32" height="32"><h3>Alcancía</h3><span class="version" data-auto="version:alcancia-app/alcancia">v0.2.0</span><span class="licencia">AGPL-3.0</span></div>
           <p data-t="alcancia">Control de gastos: junta las cartolas de tus bancos y tu IA te avisa a tiempo cuando algo se pasa.</p>
           <div class="pie"><a href="https://alcancia-app.github.io/alcancia/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/alcancia-app/alcancia" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
+        </div>
+      </article>
+      <article class="proyecto">
+        <a class="foto" href="https://minuta-app.github.io/minuta/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/minuta.jpg" alt="" width="960" height="504" loading="lazy"></a>
+        <div class="cuerpo">
+          <div class="titulo"><img src="img/minuta.svg" alt="" width="32" height="32"><h3>Minuta</h3><span class="version" data-auto="version:minuta-app/minuta">v0.4.0</span><span class="licencia">AGPL-3.0</span></div>
+          <p data-t="minuta">Sal de cada reunión con las notas listas y sabiendo cómo mejorar tu forma de comunicar.</p>
+          <div class="pie"><a href="https://minuta-app.github.io/minuta/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/minuta-app/minuta" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
         </div>
       </article>
       <article class="proyecto">
@@ -717,31 +704,44 @@ footer p{margin:0}
           <div class="pie"><a href="https://repasa-app.github.io/repasa/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/repasa-app/repasa" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
         </div>
       </article>
-      <article class="proyecto">
-        <a class="foto" href="https://esquema-app.github.io/esquema/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/esquema.jpg" alt="" width="960" height="504" loading="lazy"></a>
-        <div class="cuerpo">
-          <div class="titulo"><img src="img/esquema.svg" alt="" width="32" height="32"><h3>Esquema</h3><span class="version" data-auto="version:esquema-app/esquema">v0.3.0</span><span class="licencia">AGPL-3.0</span></div>
-          <p data-t="esquema">Diagramas y documentación que GitHub ya entiende: dibujas o escribes Mermaid, y tu IA documenta el proyecto.</p>
-          <div class="pie"><a href="https://esquema-app.github.io/esquema/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/esquema-app/esquema" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
-        </div>
-      </article>
-      <article class="proyecto">
-        <a class="foto" href="https://despeja-app.github.io/despeja/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/despeja.jpg" alt="" width="960" height="504" loading="lazy"></a>
-        <div class="cuerpo">
-          <div class="titulo"><img src="img/despeja.svg" alt="" width="32" height="32"><h3>Despeja</h3><span class="version" data-auto="version:despeja-app/despeja">v0.4.0</span><span class="licencia">AGPL-3.0</span></div>
-          <p data-t="despeja">Deja tu iPhone solo con lo necesario: respalda fotos y videos en tu Mac, verificados, limpia repetidas y capturas, y tu IA arma el plan.</p>
-          <div class="pie"><a href="https://despeja-app.github.io/despeja/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/despeja-app/despeja" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
-        </div>
-      </article>
-      <article class="proyecto">
-        <a class="foto" href="https://github.com/soydavidcornejo/kaeru" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/kaeru.jpg" alt="" width="960" height="504" loading="lazy"></a>
-        <div class="cuerpo">
-          <div class="titulo"><img src="img/kaeru.svg" alt="" width="32" height="32"><h3>Kaeru</h3><span class="version">v1.0</span><span class="licencia">MIT</span></div>
-          <p data-t="kaeru">Firmware minimal para el reproductor FiiO M9: menos apps, la rueda de volumen sin rebotes y un estilo negro con una rana kamon.</p>
-          <div class="pie"><a href="https://github.com/soydavidcornejo/kaeru/blob/main/README.es.md" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/soydavidcornejo/kaeru" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
-        </div>
-      </article>
     </div>
+    <details class="mas-apps">
+      <summary data-t="mas_apps">Ver 4 apps más</summary>
+      <div class="proyectos">
+        <article class="proyecto">
+          <a class="foto" href="https://graba-app.github.io/graba/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/graba.jpg" alt="" width="960" height="504" loading="lazy"></a>
+          <div class="cuerpo">
+            <div class="titulo"><img src="img/graba.svg" alt="" width="32" height="32"><h3>Graba</h3><span class="version" data-auto="version:graba-app/graba">v0.2.0</span><span class="licencia">AGPL-3.0</span></div>
+            <p data-t="graba">Graba tu pantalla con tu cámara y tu IA te deja notas, guion para YouTube, capítulos y subtítulos.</p>
+            <div class="pie"><a href="https://graba-app.github.io/graba/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/graba-app/graba" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="foto" href="https://corta-app.github.io/corta/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/corta.jpg" alt="" width="960" height="504" loading="lazy"></a>
+          <div class="cuerpo">
+            <div class="titulo"><img src="img/corta.svg" alt="" width="32" height="32"><h3>Corta</h3><span class="version" data-auto="version:corta-app/corta">v0.2.0</span><span class="licencia">AGPL-3.0</span></div>
+            <p data-t="corta">Editor para Shorts, Reels y TikTok: editas el texto y se edita el video. Sin marca de agua.</p>
+            <div class="pie"><a href="https://corta-app.github.io/corta/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/corta-app/corta" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="foto" href="https://esquema-app.github.io/esquema/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/esquema.jpg" alt="" width="960" height="504" loading="lazy"></a>
+          <div class="cuerpo">
+            <div class="titulo"><img src="img/esquema.svg" alt="" width="32" height="32"><h3>Esquema</h3><span class="version" data-auto="version:esquema-app/esquema">v0.3.0</span><span class="licencia">AGPL-3.0</span></div>
+            <p data-t="esquema">Diagramas y documentación que GitHub ya entiende: dibujas o escribes Mermaid, y tu IA documenta el proyecto.</p>
+            <div class="pie"><a href="https://esquema-app.github.io/esquema/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/esquema-app/esquema" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
+          </div>
+        </article>
+        <article class="proyecto">
+          <a class="foto" href="https://despeja-app.github.io/despeja/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/despeja.jpg" alt="" width="960" height="504" loading="lazy"></a>
+          <div class="cuerpo">
+            <div class="titulo"><img src="img/despeja.svg" alt="" width="32" height="32"><h3>Despeja</h3><span class="version" data-auto="version:despeja-app/despeja">v0.4.0</span><span class="licencia">AGPL-3.0</span></div>
+            <p data-t="despeja">Deja tu iPhone solo con lo necesario: respalda fotos y videos en tu Mac, verificados, limpia repetidas y capturas, y tu IA arma el plan.</p>
+            <div class="pie"><a href="https://despeja-app.github.io/despeja/" target="_blank" rel="noopener" data-t="sitio">Sitio</a><a href="https://github.com/despeja-app/despeja" target="_blank" rel="noopener" data-t="codigo">Código</a></div>
+          </div>
+        </article>
+      </div>
+    </details>
   </div>
 </section>
 
@@ -763,12 +763,12 @@ footer p{margin:0}
 <section id="trayectoria" class="raya">
   <div class="envoltura">
     <div class="cabeza">
-      <h2 data-t="h_tray">Trayectoria</h2><p data-t="p_tray">De soporte técnico a liderar equipos de desarrollo y cofundar una startup.</p>
+      <h2 data-t="h_tray">Trayectoria</h2><p data-t="p_tray">De soporte técnico a liderar equipos de desarrollo y fundar una startup.</p>
     </div>
     <ol class="linea-tiempo">
-      <li class="actual"><span class="cuando" data-t="t_zy">2025 – hoy</span><div><h3 data-t="t_zy_h">CEO y cofundador <span>· Zyvoi</span></h3><p data-t="t_zy_p">Estrategia, producto y crecimiento de una app de comunidad deportiva pensada para Latinoamérica.</p><p class="stack" data-sin-traducir>Google Cloud (GCP), Mercado Pago</p></div></li>
-      <li class="actual"><span class="cuando" data-t="t_be">2022 – hoy</span><div><h3>Tech Lead <span>· BancoEstado</span></h3><p data-t="t_be_p">Llegué a liderar un equipo de 3 desarrolladores.</p><p class="stack" data-t="t_be_stack">AWS, Salesforce, Node.js, NestJS, Next.js y más</p></div></li>
-      <li><span class="cuando">2020 – 2021</span><div><h3>Tech Lead <span>· Vigalab</span></h3><p data-t="t_vi_p">Lideré CoWatch para Codelco: trazabilidad de contactos estrechos con IoT durante el COVID-19.</p>
+      <li class="actual"><span class="cuando" data-t="t_zy">2025 – hoy</span><div><h3 data-t="t_zy_h">Co-Founder &amp; CEO <span>· Zyvoi</span></h3><p data-t="t_zy_p">Estrategia, producto y crecimiento de una app de comunidad deportiva pensada para Latinoamérica.</p><p class="stack" data-sin-traducir>Google Cloud (GCP), Mercado Pago</p></div></li>
+      <li class="actual"><span class="cuando" data-t="t_be">2022 – hoy</span><div><h3>Tech Lead <span>· BancoEstado</span></h3><p data-t="t_be_p">Lidero un equipo de 3 developers. Sandbox y plugins de pago de CompraAquí (WordPress, Shopify, Magento), pago con QR y hoy Salesforce en Mesa Mayorista.</p><p class="stack" data-t="t_be_stack">AWS, Salesforce, Node.js, NestJS, Next.js y más</p></div></li>
+      <li><span class="cuando">2020 – 2021</span><div><h3>Tech Lead <span>· Vigalab</span></h3><p data-t="t_vi_p">Definí la arquitectura en AWS con un equipo de 3. CoWatch para Codelco: trazabilidad de contactos estrechos con IoT durante el COVID-19. Después, Mine-Watch para maquinaria minera.</p>
         <p class="stack" data-sin-traducir>IoT, AWS</p></div></li>
       <li><span class="cuando">2019 – 2020</span><div><h3>Full Stack Developer <span>· Amaris Consulting</span></h3><p data-t="t_am_p">En Tanner: financiamiento automotriz.</p></div></li>
       <li><span class="cuando">2018 – 2019</span><div><h3>Full Stack Developer <span>· SONDA</span></h3><p data-t="t_so_p">En el área de AFP.</p></div></li>
@@ -791,14 +791,14 @@ footer p{margin:0}
       <div>
         <h3 data-t="e_cert">Certificaciones destacadas</h3>
         <ul>
-          <li data-t="c_1">Seguridad informática avanzada</li>
-          <li data-t="c_2">Fundamentos de pentesting</li>
-          <li data-t="c_5">Especialista en Ventas Tech 360</li>
+          <li data-t="c_1">CCNA Security (Cisco, Tec de Monterrey)</li>
+          <li data-t="c_2">Hacking ético y pentesting (Platzi)</li>
+          <li data-t="c_5">English for Developers &amp; IT Professionals</li>
         </ul>
       </div>
       <div>
         <h3 data-t="e_idi">Idiomas</h3>
-        <p class="grande" data-t="e_idi_v">Español nativo, inglés profesional</p>
+        <p class="grande" data-t="e_idi_v">Español nativo, inglés intermedio (B1)</p>
       </div>
     </div>
   </div>
@@ -847,7 +847,7 @@ footer p{margin:0}
     mo2: "I deliver early and in short cycles.", mo2p: "Releases that real users can test from the start and that improve with every cycle.", mo2e: "Proof: the published releases of the open apps",
     mo3: "I document so the team doesn't depend on me.", mo3p: "Every project has a single guide with its rules, architecture and how to test each change.",
     mo4: "Security and privacy from day one.", mo4p: "Least privilege, secrets in the Keychain and agents that review privacy before every change.", mo4e: "Proof: Alcancía's review agents",
-    ubicacion: "AI engineering in Santiago, Chile",
+    ubicacion: "Tech Lead · AI Engineering · Santiago, Chile",
     trabaje: "I've worked at",
     nav_ayuda: "Services",
     h_ayuda: "How I can help", prueba: "Proof:",
@@ -856,9 +856,9 @@ footer p{margin:0}
     of3: "Technical leadership of product teams", of3p: "Architecture, engineering practices and a team that delivers.", of3e: "Tech Lead at BancoEstado, with a team of 3 developers",
     saltar: "Skip to content", secciones: "Sections", tema: "Switch between light and dark mode",
     nav_estr: "How I work", nav_metas: "Goals", nav_proy: "Projects", nav_tray: "Experience", nav_cont: "Contact",
-    tesis: "I build digital products people trust.",
+    tesis: "I take AI to production safely.",
     pi1: "Financial services", pi1p: "6+ years building software for banking, pensions and credit: BancoEstado, pension funds (AFP, at SONDA) and auto financing at Tanner (through Amaris Consulting).",
-    pi2: "Sport and community", pi2p: "Co-founder and CEO of Zyvoi: so more people play and coordinate less.",
+    pi2: "Sport and community", pi2p: "Co-Founder &amp; CEO of Zyvoi: so more people play and coordinate less.",
     pi3: "AI and privacy", pi3p: "Open apps that use each person's own AI and keep their data on their computer.",
     cta_hablar: "Let's talk", cta_zy: "Meet Zyvoi", cv: "Download CV",
     retrato_alt: "David Cornejo smiling, wearing a purple Zyvoi T-shirt",
@@ -866,11 +866,10 @@ footer p{margin:0}
     hc1v: "12+ years", hc1p: "in technology",
     hc2v: "6+ years", hc2p: "in financial services",
     hc3p: "of development teams",
-    hc4v: "Co-founder and CEO", hc4p: "of Zyvoi",
+    hc4v: "Co-Founder &amp; CEO", hc4p: "of Zyvoi",
     via: "via",
-    zc5v: "200+",
     zc5p: "registered players", zc6p: "games played",
-    zy_rol: "Co-founder and CEO since May 2025.",
+    zy_rol: "Co-Founder &amp; CEO since May 2025.",
     zy_h: "So more people play and get to know each other through sport.",
     z_p: "A Chilean app to find games, build teams and book courts: football, padel, tennis, basketball and more.",
     zy_dep: "Sports", d_fut: "Football", d_pad: "Padel", d_ten: "Tennis", d_bas: "Basketball",
@@ -880,7 +879,7 @@ footer p{margin:0}
     zf4: "Teams", zf4p: "Build your team or join one.",
     zf5: "Sharing", zf5p: "Share the game to fill the open spots.",
     zr_p: "In production for sports venues: courts, schedules and prices, bookings and payments with Mercado Pago, with the cost split among players.",
-    zc1: "March 2026", zc1p: "launched in Chile, on iOS and Android", zc2: "4 sports", zc2p: "across 7 regions of Chile", zc3p: "part of the Cloud program", zc4p: "organic and bootstrapped",
+    zc1: "March 2026", zc1p: "launched in Chile, on iOS and Android", zc2: "4 sports", zc2p: "across 8 regions of Chile", zc3p: "part of the Cloud program", zc4p: "organic and bootstrapped",
     zy_ios: "Download Zyvoi",
     zy_alt1: "The “My games” screen of the Zyvoi app, with sport filters and the Create game button",
     zy_alt2: "The “Ranking” screen of the Zyvoi app: football players in the Santiago Metropolitan Region with their ranking, win rate and games played",
@@ -891,19 +890,18 @@ footer p{margin:0}
     vo_e1: "Real problem", vo_e2: '<tspan x="470">Build</tspan><tspan x="470" dy="19">and open</tspan>',
     vo_e3: "Use and learning", vo_e4: '<tspan x="90">Apply</tspan><tspan x="90" dy="19">at scale</tspan>',
     ps1: "A real problem", ps1p: "My kids studied from photos of their notebooks and there was no simple tool for it. That's how Repasa was born.",
-    ps2: "I build it and open it", ps2p: "With AI agents I reach a usable version, with automated tests, and publish it as open source. That's how the five apps came out.",
+    ps2: "I build it and open it", ps2p: "With AI agents I reach a usable version, with automated tests, and publish it as open source. That's how the seven apps came out.",
     ps3: "Real use, real learning", ps3p: "Connecting Alcancía to a real Mercado Pago account surfaced installment purchases and balances that didn't add up. Today the app understands them.",
     ps4: "I take it to scale", ps4p: "What I learn about agents, MCP and product reaches Zyvoi and my work as a Tech Lead, and opens the next problems to solve.",
     vo_cierre: "Every turn leaves behind a product, a community and something learned.",
     h_motor: "The engine: what I work with today", p_motor: "What keeps the cycle turning fast and under control. Each piece, with its proof.",
     k1p: "I design the environment agents work in: one guide per project (AGENTS.md), scoped tools and permissions, and tests that gate every change.",
-    k2p: "Fully automated development teams running on Raspberry Pi with OpenClaw and Hermes Agent, plus agent workflows for sales and content with logs that learn.",
+    k2p: "Agent workflows for sales and content at Zyvoi: each agent has its task, its log and a human who approves before anything is sent.",
     k3p: "Claude Code, Codex and Gemini CLI as my everyday team, with specialized subagents that review privacy, security and community contributions.",
     k4p: "MCP servers so each person's AI can query their own data (Alcancía) and internal tools for Zyvoi, with just the context needed and nothing more.",
     k5p: "Apps that use each person's own AI and subscription, with on-device transcription (whisper.cpp) and responses validated before use.",
     k6p: "Pentesting training applied to agents: least privilege, keys in the Keychain, read-only access and human review before anything ships.",
     kl1: "See Alcancía's AGENTS.md", kl3: "See the projects", kl4: "See Alcancía's MCP server", kl5: "How Minuta uses your AI", kl6: "See the review agents",
-    arq: 'In Boris Cherny\'s five archetypes, my strengths are prototyping, building and growing. <a href="https://www.inc.com/ashley-couto/claude-code-startup-needs-employee-archetypes/91370409" target="_blank" rel="noopener">The archetypes, per Inc.</a>',
     h_metas: "Goals 2026–2027", p_metas: "Four concrete goals, each with how it is measured.",
     mt_mido: "How I'll measure it",
     mt1_de: "Zyvoi", mt1: "Product-market fit in Chile, then Latin America",
@@ -925,23 +923,22 @@ footer p{margin:0}
     pz_ver: "See how it works",
     esquema: "Diagrams and documentation GitHub already understands: draw or write Mermaid, and your AI documents the project.",
     despeja: "Keep only what you need on your iPhone: back up photos and videos to your Mac, verified, clean up duplicates and screenshots, and your AI makes the plan.",
-    kaeru: "A minimal firmware for the FiiO M9 player: fewer apps, a volume wheel without bounces, and a black look with a frog kamon.",
-    pr_1: "Free, no accounts", pr_3: "Your own AI", pr_4: "Spanish and English",
+    mas_apps: "See 4 more apps", pr_1: "Free, no accounts", pr_3: "Your own AI", pr_4: "Spanish and English",
     minuta: "Leave every meeting with your notes ready and knowing how to communicate better.",
     graba: "Record your screen with your camera; your AI writes notes, a YouTube script, chapters and subtitles.",
     corta: "Editor for Shorts, Reels and TikTok: edit the text and the video edits itself. No watermark.",
     alcancia: "Expense tracking: bring your bank statements together and your AI warns you in time when something's off.",
     repasa: "Study from a photo of the school notebook: summary, test-style questions and daily review.",
     sitio: "Website", codigo: "Code",
-    h_tray: "Experience", p_tray: "From tech support to leading development teams and co-founding a startup.",
-    t_zy: "2025 – today", t_zy_h: "CEO & co-founder <span>· Zyvoi</span>", t_zy_p: "Strategy, product and growth of a sports community app built for Latin America.",
-    t_be: "2022 – today", t_be_p: "I came to lead a team of 3 developers.", t_be_stack: "AWS, Salesforce, Node.js, NestJS, Next.js and more",
-    t_vi_p: "Led CoWatch for Codelco: IoT-based close-contact tracing during COVID-19.",
+    h_tray: "Experience", p_tray: "From tech support to leading development teams and founding a startup.",
+    t_zy: "2025 – today", t_zy_h: "Co-Founder &amp; CEO <span>· Zyvoi</span>", t_zy_p: "Strategy, product and growth of a sports community app built for Latin America.",
+    t_be: "2022 – today", t_be_p: "I lead a team of 3 developers. CompraAquí sandbox and payment plugins (WordPress, Shopify, Magento), QR payments, and now Salesforce on the Wholesale Desk.", t_be_stack: "AWS, Salesforce, Node.js, NestJS, Next.js and more",
+    t_vi_p: "Defined the AWS architecture with a team of 3. CoWatch for Codelco: IoT-based close-contact tracing during COVID-19. Then Mine-Watch for mining machinery.",
     t_am_p: "At Tanner: auto financing.", t_so_p: "In the pension fund (AFP) area.",
     t_antes: "Tech support, IT management and full-stack development <span>· Adexus, Comercial IP, Incobech and Qanalytics (plus Integ, 2022)</span>",
     h_est: "Education and certifications", e_tit: "Degree", e_h: "Computer Engineering",
-    e_cert: "Selected certifications", c_1: "Advanced IT security", c_2: "Pentesting fundamentals", c_5: "Tech Sales Specialist 360",
-    e_idi: "Languages", e_idi_v: "Native Spanish, professional English",
+    e_cert: "Selected certifications", c_1: "CCNA Security (Cisco, Tec de Monterrey)", c_2: "Ethical hacking and pentesting (Platzi)", c_5: "English for Developers &amp; IT Professionals",
+    e_idi: "Languages", e_idi_v: "Native Spanish, intermediate English (B1)",
     h_porque: "Why I do what I do",
     pq_1: "I start at home. I'm from Santiago, married and a dad of three, and almost everything I build began as something we needed: Repasa, so my kids can study from a photo of their notebook; Alcancía, to put our household finances in order; Minuta, to get better in my meetings.",
     pq_2: "I believe your data is yours and that the AI reading it should be yours too. And I believe sport brings people together: that's why Zyvoi exists.",
